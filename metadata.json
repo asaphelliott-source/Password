@@ -1,0 +1,6 @@
+{
+  "name": "Password",
+  "description": "A secure, production-quality offline password manager using AES-256 encryption and biometric authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
